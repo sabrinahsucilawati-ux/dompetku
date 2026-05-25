@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #F7F3EE;
+  --cream-dark: #EDE8E1;
+  --bark: #2C2018;
+  --bark-mid: #5C4A32;
+  --bark-light: #9C8066;
+  --moss: #3D6B4F;
+  --moss-light: #EAF2ED;
+  --rose: #C4503A;
+  --rose-light: #FAEAE7;
+  --gold: #C9962A;
+  --gold-light: #FBF4E3;
+  --sand: #D4BC99;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--cream);
+  color: var(--bark);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+.font-serif { font-family: 'Instrument Serif', serif; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream-dark); }
+::-webkit-scrollbar-thumb { background: var(--sand); border-radius: 3px; }
+
+.card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid var(--cream-dark);
+  box-shadow: 0 1px 3px rgba(44,32,24,0.06);
+}
+
+.btn-primary {
+  background: var(--bark);
+  color: var(--cream);
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.btn-primary:hover { background: var(--bark-mid); transform: translateY(-1px); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--bark-mid);
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid var(--cream-dark);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.btn-ghost:hover { background: var(--cream-dark); }
+
+input, select, textarea {
+  background: var(--cream);
+  border: 1px solid var(--cream-dark);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: var(--bark);
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  transition: border 0.15s;
+  width: 100%;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--bark-light);
+  background: white;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.tag-out { background: var(--rose-light); color: var(--rose); }
+.tag-in { background: var(--moss-light); color: var(--moss); }
+.tag-cat { background: var(--gold-light); color: var(--gold); }
